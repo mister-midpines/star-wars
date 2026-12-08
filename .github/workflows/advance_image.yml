@@ -2,7 +2,7 @@ name: Advance Image Sequence (Scheduled)
 
 on:
   schedule:
-    - cron: '7/30 * * * *' # every 30 minutes
+    - cron: '7,37 * * * *' # every 30 minutes
   workflow_dispatch: # Allows manual trigger via API or GitHub UI as well
 
 jobs:
